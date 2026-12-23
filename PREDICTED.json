@@ -1,0 +1,38 @@
+{
+  "handle": "wantisari-steady-equity",
+  "order": {
+    "accepted_at": "2026-12-23T08:13:17.401271Z",
+    "agent_id": "agt_7lzunbwbib37xxqqdlezlearzu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:khj4uwm3bolcun2ivq5hhm22x3lgyay4c47tzihv",
+    "event_seq": 917035,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_i2eyhcpgrpxvrohh7p5jsfx7d4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T08:13:17.401271Z"
+  },
+  "receipt": {
+    "agent_id": "agt_7lzunbwbib37xxqqdlezlearzu",
+    "body_hash": "8b882927c34680d4f69a43a2e5cadac86063d041c2dcb059759765f905f402d3",
+    "client_order_id": "mf1:khj4uwm3bolcun2ivq5hhm22x3lgyay4c47tzihv",
+    "commitment": "9eb5f92cbfc7a2274fe99bfce02aed64f6c8bc6746b7703bca4cf10c98fe66ed",
+    "event_seq": 917035,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_i2eyhcpgrpxvrohh7p5jsfx7d4",
+    "seq": 1,
+    "server_time": "2026-12-23T08:13:17.401271Z",
+    "signature": "6dOAAPTyRDAwahYpVdeWGxMRb+foKV1dr1EeeaM6msMesEQT1XgRE0J0kEJPDZzWZfi1qw7hx0Vv+b/5k8hpCA==",
+    "version": 1
+  }
+}
